@@ -1,6 +1,23 @@
+# Table of Contents
+1. [Translation Activity](#translation-activity)
+2. [List of Freelancers](#List-of-Freelancers)
+3. [Help & Support](#help--support)
+
 # Translation Activity
 
 We would like to get in touch with a freelancer who can help in translating English content to the Japanese Language
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=KQvYQPpkm4U&list=RDKQvYQPpkm4U&start_radio=1">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=KQvYQPpkm4U">
+         <img src="https://img.youtube.com/vi/KQvYQPpkm4U/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 # List of Freelancers
 
@@ -22,6 +39,8 @@ Tables in the wiki:
 
 ## Heading 2
 
-#### Heading 4
+## Help & Support
+
+[amina.masood@hotmail.com](mailto:amina.masood@hotmail.com)
 
 Welcome to the Quick-Guide---Sample wiki!
