@@ -8,7 +8,7 @@
 We would like to get in touch with a freelancer who can help in translating English content to the Japanese Language
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=KQvYQPpkm4U&list=RDKQvYQPpkm4U&start_radio=1">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
